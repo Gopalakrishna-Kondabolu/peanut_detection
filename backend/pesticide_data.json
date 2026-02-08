@@ -1,0 +1,72 @@
+[
+  {
+    "pest_name": "Healthy Peanut Plant",
+    "scientific_name": "Arachis hypogaea",
+    "description": "The peanut plant exhibits no visible signs of disease, pests, or nutrient deficiencies. The leaves are uniformly healthy and appear robust.",
+    "severity": "Low Severity",
+    "cultural_control": "Maintain good agricultural practices, including proper irrigation and soil fertility management.",
+    "chemical_control": "No chemical treatments needed.",
+    "biological_control": "No biological treatments needed."
+  },
+  {
+    "pest_name": "Healthy Peanut Stem",
+    "scientific_name": "Arachis hypogaea",
+    "description": "The peanut stem is healthy, showing a strong vascular structure with no signs of rot, mycelium, or boring damage. It effectively supports the plant's weight and nutrient transport.",
+    "severity": "Low Severity",
+    "cultural_control": "Ensure proper spacing to prevent overcrowding and maintain stem strength. Monitor for any basal rot signs during humid weather.",
+    "chemical_control": "No chemical treatments required for a healthy stem.",
+    "biological_control": "Encourage a healthy soil microbiome to prevent soil-borne pathogens from attacking the stem base."
+  },
+  {
+    "pest_name": "Healthy Peanut Pod",
+    "scientific_name": "Arachis hypogaea",
+    "description": "The peanut pod is firm and well-developed, with a clear, tan-colored husk and no signs of dark rot or pest-drilled holes. The interior kernels are expected to be developing normally.",
+    "severity": "Low Severity",
+    "cultural_control": "Ensure adequate calcium and moisture during the pegging and pod development stages to maintain pod health.",
+    "chemical_control": "No chemical treatments needed.",
+    "biological_control": "Continue with standard preventative biological practices."
+  },
+  {
+    "pest_name": "Peanut Rust",
+    "scientific_name": "Puccinia arachidis",
+    "description": "Characterized by small, reddish-brown pustules on the leaf surface. Can lead to premature defoliation and significant yield loss.",
+    "severity": "Medium Severity",
+    "cultural_control": "1. Plant resistant varieties. 2. Practice crop rotation. 3. Remove infected debris.",
+    "chemical_control": "Apply fungicides like Chlorothalonil or Tebuconazole at first sign of symptoms.",
+    "biological_control": "Use Trichoderma-based formulations as a foliar spray."
+  },
+  {
+    "pest_name": "Peanut Pod Borer Infestation",
+    "scientific_name": "Spodoptera litura or Helicoverpa armigera",
+    "description": "The image displays a peanut pod infested with numerous larvae, likely peanut pod borers. These pests bore into the developing pods, feeding on the kernels and causing significant damage, leading to reduced yield and quality. The presence of multiple larvae within a single pod indicates a severe infestation.",
+    "severity": "High Severity",
+    "cultural_control": "1. Practice crop rotation with non-leguminous plants to break the pest cycle. 2. Ensure proper field sanitation by removing and destroying infested pods and crop residues after harvest. 3. Implement deep plowing to expose pupae to predators and adverse environmental conditions.",
+    "chemical_control": "1. Apply insecticides such as chlorantraniliprole (e.g., Coragen) or flubendiamide (e.g., Takumi) during the peanut flowering and pod development stages. 2. Use granular insecticides like carbofuran (e.g., Furadan) at planting or early growth stages for systemic protection. 3. Consider soil drenching with neonicotinoids like imidacloprid (e.g., Admire Pro) if early season pest pressure is high.",
+    "biological_control": "1. Encourage natural enemies such as parasitic wasps (e.g., Braconidae, Ichneumonidae families) that parasitize the larvae. 2. Apply entomopathogenic nematodes (EPN) like Heterorhabditis indica or Steinernema carpocapsae to the soil, which can infect and kill soil-dwelling larvae and pupae. 3. Utilize microbial insecticides containing Bacillus thuringiensis (Bt) strains specific to lepidopteran pests, which can be applied as a foliar spray."
+  },
+  {
+    "pest_name": "Stem Rot",
+    "scientific_name": "Sclerotium rolfsii",
+    "description": "Yellowing and wilting of branches followed by death. White fungal growth (mycelium) often appears at the base of the plant.",
+    "severity": "High Severity",
+    "cultural_control": "1. Deep burial of crop residue. 2. Rotation with non-host crops. 3. Avoid excessive irrigation.",
+    "chemical_control": "Apply fungicides like tebuconazole aimed at the plant base.",
+    "biological_control": "Use Trichoderma harzianum as a soil amendment."
+  },
+  {
+    "pest_name": "Pod Rot",
+    "scientific_name": "Rhizoctonia/Pythium complex",
+    "description": "Pods appear dark and decayed, often with a hollow or watery interior. seeds fail to develop.",
+    "severity": "High Severity",
+    "cultural_control": "1. Maintain balanced soil fertility (Calcium/Gypsum). 2. Avoid over-irrigation. 3. Harvest timely.",
+    "chemical_control": "Soil-applied fungicides like Mefenoxam or Azoxystrobin.",
+    "biological_control": "Soil application of Bacillus subtilis."
+  },
+  {
+    "pest_name": "Aphids",
+    "scientific_name": "Aphis craccivora",
+    "cultural_control": "Use yellow sticky traps and maintain field sanitation.",
+    "chemical_control": "Spray Dimethoate 30 EC or Methyl demeton 25 EC.",
+    "biological_control": "Encourage ladybird beetles and lacewings."
+}
+]
