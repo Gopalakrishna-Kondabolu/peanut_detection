@@ -1,11 +1,8 @@
 path: C:/Users/gopal/Downloads/27/27/data/peanut_dataset
 train: images/train
-val: images/train  # This fixes the crash!
+val: images/train 
+
 names:
-  0: Aphids
-  1: Leafhoppers
-  2: Tobacco Caterpillar
-  3: Red Hairy Caterpillar
-  4: Thrips
-  5: Peanut Rust
-  6: Early Leaf Spot
+  0: Leaf Disease
+  1: Healthy Leaf
+  2: Pod Disease
